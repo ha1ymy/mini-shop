@@ -1,0 +1,16 @@
+{
+  "name": "mini-shop",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Practice app for learning Playwright + CI in a team workflow",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^5.3.0"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.65.2",
+    "@types/node": "^26.6.11"
+  }
+}
